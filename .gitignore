@@ -1,0 +1,9 @@
+data/
+cache/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+results/*.log
+results/cv_oof_predictions.csv
+results/test_predictions_unlabeled.csv

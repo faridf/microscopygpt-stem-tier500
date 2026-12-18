@@ -1,0 +1,18 @@
+{
+    "model_name": "Lattice-aware GBDT ensemble (ZNCC lattice extraction + prototype k-NN + candidate ranking)",
+    "project_url": "https://github.com/faridf/microscopygpt-stem-tier500",
+    "date_submitted": "12-18-2026",
+    "author_email": "",
+    "database_version": "12-17-2026",
+    "team_name": "faridf",
+    "language": "python",
+    "os": "linux",
+    "software_used": "python,numpy,scipy,pillow,pyarrow,scikit-learn,lightgbm,xgboost",
+    "hardware_used": "CPU only (8 cores); no GPU required",
+    "git_url": [
+        "https://github.com/faridf/microscopygpt-stem-tier500"
+    ],
+    "time_taken_seconds": {
+        "AI-AtomGen-stem_a-c2db-test-mae.csv.zip": "1346"
+    }
+}
